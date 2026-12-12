@@ -8,7 +8,7 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 | quiz-nursing.html | Nursing | 333 |
 | quiz-psihologie-examen.html | Psihologie medicală | 300 |
 | quiz-igiena.html | Igienă | 696 |
-| quiz-fiziologie-examen.html | Fiziologie | 517 |
+| quiz-fiziologie-examen.html | Fiziologie | 361 |
 | quiz-biostatistica-examen.html | Biostatistică | 477 |
 
 ## Istoric modificări
@@ -28,3 +28,11 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 - În `index.html`: card nou în `QUIZZES` (culoare `#3b4cc0`, iconiță nouă `chart`).
 - Fără explicații (documentul nu le are). Corecturi: nr. 136 refăcut (variantele erau rupte în document), variante duplicate eliminate, notă la nr. 184 (imaginea boxplot e decupată). Răspunsuri de verificat: nr. 184, nr. 419 (RA = 80% → „expunere benefică”).
 - 13 enunțuri din culegerea oficială (365) nu apar în aceste quiz-uri: 181–183, 212, 236–240, 242, 245–247 (numerotarea culegerii).
+
+### 2026-12-12 · Fiziologie refăcută pe culegerea de examen (361 de grile)
+- `quiz-fiziologie-examen.html` conține acum doar grilele din culegerea de examen: „secret.pdf” (1–160) și „161-360.pdf” (161–300 text + 61 de capturi de ecran, 301–361; capturile „catecolamine” apar de două ori în PDF, de aceea sunt 361).
+- Răspunsurile corecte sunt exact cele din aceste două fișiere. Pentru grilele 1–300, unde documentul dă doar răspunsurile corecte, variantele complete au fost luate din: vechiul quiz de fiziologie din acest repo, „Fiziologie_269_intrebari”, „Fiziologie_rezolvat.docx”, „fizmiau.pdf”, „kostelandronache.pdf”, „shhhh.pdf” și repo-urile Quiz-Fizio, Quiz-Fizio2, Fizio-sem3-tot2.
+- 37 de grile nu existau cu variante în nicio sursă: au răspunsul corect din document, iar variantele greșite au fost completate pentru exersare (în quiz apare nota „ⓘ În document este dat doar răspunsul corect…”).
+- Imaginile (tabele, EKG, curbe presiune-volum, ciclul menstrual, ciclul cardiac, potențiale de acțiune) sunt decupate din PDF-urile originale.
+- Fiecare grilă are explicație; 5 teme: endocrin, SNV, inimă – electrofiziologie/ECG, inimă – ciclul cardiac, circulație.
+- `KEY` schimbat în `fiziologie-examen-v2` (progresul vechi nu se mai aplică); în `index.html` cardul are acum `n:361`, `key:"fiziologie-examen-v2"` și subtitlul „Examen · sesiunea 2026–2027”.
