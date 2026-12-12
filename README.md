@@ -7,7 +7,7 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 | quiz-anatomie-completa.html | Anatomie | 1424 |
 | quiz-nursing.html | Nursing | 333 |
 | quiz-psihologie-examen.html | Psihologie medicală | 300 |
-| quiz-igiena.html | Igienă | 696 |
+| quiz-igiena.html | Igienă | 160 |
 | quiz-fiziologie-examen.html | Fiziologie | 361 |
 | quiz-biostatistica-examen.html | Biostatistică | 477 |
 
@@ -36,3 +36,9 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 - Imaginile (tabele, EKG, curbe presiune-volum, ciclul menstrual, ciclul cardiac, potențiale de acțiune) sunt decupate din PDF-urile originale.
 - Fiecare grilă are explicație; 5 teme: endocrin, SNV, inimă – electrofiziologie/ECG, inimă – ciclul cardiac, circulație.
 - `KEY` schimbat în `fiziologie-examen-v2` (progresul vechi nu se mai aplică); în `index.html` cardul are acum `n:361`, `key:"fiziologie-examen-v2"` și subtitlul „Examen · sesiunea 2026–2027”.
+
+### 2026-12-12 · Igienă redusă la enunțurile de examen
+- Comparat `quiz-igiena.html` (696 de grile) cu „Enunțuri_examen_Igiena-144064.docx” (285 de enunțuri, doar întrebările, fără variante).
+- Au rămas doar cele 160 de grile din quiz care corespund celor 147 de enunțuri identice (unele enunțuri au mai multe variante în quiz, de ex. „Intoxicaţia alimentară”, „Formele micotoxicozelor”). Restul de grile au fost scoase.
+- Enunțurile care nu sunt în quiz (≈101 noi + 37 doar asemănătoare) nu au putut fi adăugate, fiindcă documentul nu are variante de răspuns.
+- `KEY` schimbat în `igiena-examen-v2`; în `index.html` cardul are `n:160`, `key:"igiena-examen-v2"`, subtitlul „Examen · sesiunea 2026–2027”. Versiunea veche (696) rămâne în istoricul git (commit-ul dinainte de 2026-12-12).
