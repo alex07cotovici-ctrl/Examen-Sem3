@@ -74,6 +74,7 @@ const QUIZZES=[
  {file:"quiz-psihologie-examen.html",key:"psihologie-medicala-v1",title:"Psihologie medicală",sub:"Examen · sesiunea 2026–2027",n:300,color:"#7a4fb3",icon:"mind"},
  {file:"quiz-igiena.html",key:"igiena-examen-v1",title:"Igienă",sub:"Examen · sem. 3",n:696,color:"#0d6b60",icon:"drop"},
  {file:"quiz-fiziologie-examen.html",key:"fiziologie-examen-v1",title:"Fiziologie",sub:"Examen · SNV, endocrin, cardiovascular",n:517,color:"#c9960c",icon:"heart"},
+ {file:"quiz-biostatistica-examen.html",key:"biostatistica-examen-v1",title:"Biostatistică",sub:"Examen · biostatistică și metodologia cercetării",n:477,color:"#3b4cc0",icon:"chart"},
 ];
 const ICONS={
  bone:'<path d="M7 5a2.5 2.5 0 1 0-2 4l10 10a2.5 2.5 0 1 0 4-2 2.5 2.5 0 1 0-2-4L7 3a2.5 2.5 0 1 0-2 2"/>',
@@ -82,6 +83,7 @@ const ICONS={
  drop:'<path d="M12 3s-6 7-6 11a6 6 0 0 0 12 0c0-4-6-11-6-11z"/>',
  heart:'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',
  cell:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/>',
+ chart:'<path d="M2 20h20"/><path d="M3 18.5C7 18.5 8.5 6 12 6s5 12.5 9 12.5"/><path d="M12 9v9"/>',
  book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 19V5"/>'
 };
 const load=k=>{try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}};
