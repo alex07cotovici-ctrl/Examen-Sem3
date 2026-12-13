@@ -13,6 +13,11 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-13 · Psihologie medicală: corecturi la grilele 24 și 217
+- Nr. 24 („Marcați metodele de cercetare în psihologie”, CM): „analiza statistică a datelor” nu mai e marcată corectă. Corecte rămân „studiul de caz”, „experimentul” și „observarea”. Explicația a fost actualizată.
+- Nr. 217 („Care dintre următorii factori psihologici influențează comunicarea?”, CM): „cultura” nu mai e marcată corectă. Corecte rămân „inteligența” și „emoțiile”. Explicația a fost actualizată (anturajul, cultura și statutul social sunt factori socio-culturali).
+- Ambele corecturi au fost cerute de Alex. Aceleași corecturi (plus 257) sunt făcute și în versiunea pentru grup și în versiunea de vânzare (cu counter de la 2.200), care nu sunt în repo.
+
 ### 2026-12-13 · Psihologie medicală: corectură la grila 257
 - Nr. 257 („Care din elementele de mai jos descriu tipuri de iatrogenii?”, CM): înainte erau marcate corecte toate 5 variantele. Acum „iatrogenia farmaceutică” e marcată greșită; corecte rămân „de investigație, intervenție și explorare”, „psihică sau de comunicare”, „iatrogeniile medicamentoase” și „de spital”. Explicația a fost actualizată. Corectura a fost cerută de Alex.
 
