@@ -13,6 +13,9 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-13 · Psihologie medicală: corectură la grila 257
+- Nr. 257 („Care din elementele de mai jos descriu tipuri de iatrogenii?”, CM): înainte erau marcate corecte toate 5 variantele. Acum „iatrogenia farmaceutică” e marcată greșită; corecte rămân „de investigație, intervenție și explorare”, „psihică sau de comunicare”, „iatrogeniile medicamentoase” și „de spital”. Explicația a fost actualizată. Corectura a fost cerută de Alex.
+
 ### 2026-12-10 · Psihologie medicală înlocuită
 - `quiz-psihologie-examen.html` a fost înlocuit cu quiz-ul nou din „Colecția teste Psihologie medicală 2026–2027” (300 de grile CS/CM, răspunsurile exact ca în document, explicație la fiecare, 11 teme).
 - În `index.html`, cardul de psihologie: `key` schimbat din `psihologie-examen-2024-v1` în `psihologie-medicala-v1` (KEY-ul quiz-ului nou), subtitlul schimbat în „Examen · sesiunea 2026–2027”.
