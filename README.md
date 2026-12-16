@@ -13,6 +13,22 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-16 · Biostatistică: comparație cu „Biostatistika voprosy s otvetami” (465 de întrebări, RU) și 6 corecturi
+- Alex a trimis un PDF în rusă cu 465 de întrebări (un „trenajor”), cu răspunsurile marcate cu verde (380 din lista catedrei + 85 în afara ei). Claude a potrivit fiecare întrebare cu quiz-ul: 414 întrebări rusești au corespondent în quiz; 51 nu au (printre ele, cele 13 enunțuri din culegere care lipseau din quiz: regresiile, validitatea, scopul/obiectivele etc.); 25 de întrebări din quiz (nr. 313–338, fără 325) nu apar în PDF.
+- Corecturi aplicate (greșeli obiective, confirmate de PDF):
+  - Nr. 29 (scala ordinală se mai numește): corecte acum „de ordine” **și „de ierarhizare”**; grila devine CM.
+  - Nr. 62 (distribuția de frecvențe a datelor cantitative): „Corelograma” nu mai e marcată corectă (corelograma arată legătura dintre 2 variabile, nu o distribuție de frecvențe).
+  - Nr. 177 (asigurarea cu medici): variantele din document erau copiate de la altă grilă; înlocuite cu variantele corecte, răspuns **200 / 80.000 × 10.000**.
+  - Nr. 179 (prevalența specifică după cauză, cancer uterin): **30 / 30.000 × 1.000** (numitorul = femeile), înainte 30 / 80.000 × 1.000.
+  - Nr. 184 (boxplot, Q1): **80** (înainte 105, care e maximul). Nota despre imaginea decupată a fost scoasă.
+  - Nr. 306: enunțul conținea din greșeală textul „[x] eroarea de tip II” (eroare la extragere); enunțul a fost curățat și „eroarea de tip II” a fost adăugată ca variantă corectă, alături de „eroarea beta” (CM).
+- Diferențe lăsate neschimbate, de decis de Alex:
+  - Nr. 222/223 (r = −0,6): PDF-ul rusesc spune **medie**; în quiz e „puternică”, după corectura cerută de Alex pe 16.12. Scara din PDF: |r| < 0,3 slabă, 0,3–0,7 medie, > 0,7 puternică.
+  - Nr. 78/79 (statistica descriptivă): PDF-ul spune „măsurile tendinței centrale și ale variabilității”, fără mărimile relative; la 78 „rata” e marcată corectă (decizia din 16.12).
+  - Nr. 419 (RA = 80%): PDF-ul spune „80% din cazuri la expuși se datorează expunerii” (deci expunere dăunătoare); în quiz e marcat „expunere benefică”.
+  - Nr. 44 (notele studenților): PDF-ul spune ordinală + nealternativă; în quiz variantele nu conțin „ordinală” și e marcat raport + continuă.
+  - Nr. 113 (majoritatea valorilor < mediana): PDF-ul spune asimetrie pozitivă; în quiz e „Nu există, falsă” (logic corect: mediana împarte mereu valorile în jumătăți).
+
 ### 2026-12-16 · Biostatistică: corecturi la 15 grile
 Corecturi cerute de Alex (din capturi de ecran cu răspunsurile corecte):
 - Nr. 31 (scalele pentru care ORDONAREA are sens): corecte acum ordinal, de interval **și de raport** (înainte lipsea „de raport”).
