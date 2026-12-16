@@ -14,6 +14,13 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-16 · Biostatistică · comparație cu „examen_biostat_doc.pdf”
+- Comparat PDF-ul `examen_biostat_doc.pdf` (402 întrebări în română, răspunsurile corecte marcate cu bold) cu `quiz-biostatistica-trenajor.html`. Toate cele 402 au corespondent în trenajor: 351 au același enunț, iar 51 sunt variante cu alte cifre (populații, rate, AR, r, CV, boxplot, valori t, standardizare). 72 de întrebări din trenajor nu apar în PDF.
+- Trenajor, întrebarea 169 (r = −0,60): răspunsul a devenit „negativă + puternică” (înainte „medie”), cum e în PDF (întrebările 222 și 224). Așa era deja în quiz-ul de examen, după corecturile din poze.
+- Trenajor, întrebarea 412 (distribuția normală din imagine): acum sunt corecte ambele variante, „normală” și „în formă de clopot”, ca în PDF (întrebarea 350).
+- Am adăugat o explicație (fără să schimb răspunsul) la trenajor 174, 175, 431 și la examen 231–234: în PDF, pentru |r| = 0,8–0,9, corelația e „foarte puternică”; când varianta asta lipsește, „puternică” rămâne răspunsul.
+- Trenajor 280: am adăugat o explicație că varianta „de apariție” apare în PDF ca „de prevalență”.
+
 ### 2026-12-16 · Biostatistică · Trenajor (quiz nou, 465 de întrebări)
 - Fișier nou `quiz-biostatistica-trenajor.html`, făcut din PDF-ul „Biostatistika voprosy s otvetami” (trenajor în rusă, 465 de întrebări: 380 din lista catedrei + 85 în afara ei). Toate întrebările și variantele au fost traduse în română de Claude; ordinea variantelor e aceeași ca în PDF, iar răspunsurile corecte sunt cele marcate cu verde acolo. CS/CM după numărul de răspunsuri corecte.
 - Fiecare întrebare are o etichetă cu sursa: „Lista catedrei nr. X” (cu „variantă” unde PDF-ul o marca așa) sau „În afara listei”. La întrebările al căror răspuns a fost „formulat după teorie” în PDF apare o explicație care spune asta.
