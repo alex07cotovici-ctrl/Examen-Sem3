@@ -14,6 +14,9 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-16 · Biostatistică · Trenajor: schemele și tabelele în verde
+- În `quiz-biostatistica-trenajor.html`, schemele și tabelele refăcute în română (standardizare, tabel 2×2, incidență, designul studiilor, diagramele cu bare) erau desenate în albastru (`#2d5b8c`, `#5b7fa6`). Acum sunt în verdele celorlalte quiz-uri (`#0d6b60`, `#4f9a8e`, fundal `#e3efec`). Graficele originale (imaginile WebP) au rămas neschimbate.
+
 ### 2026-12-16 · Biostatistică · culori ca la celelalte quiz-uri
 - În `quiz-biostatistica-examen.html` și `quiz-biostatistica-trenajor.html` am înlocuit paleta albastru-indigo cu cea verde din celelalte quiz-uri (accent `#0d6b60`, mod întunecat `#3fc0ae`). Acum eticheta CS e verde și CM e albastră (`#2c5ea8`), la fel ca în Psihologie, Igienă și celelalte quiz-uri. Culorile confetti-urilor au fost aliniate și ele.
 
