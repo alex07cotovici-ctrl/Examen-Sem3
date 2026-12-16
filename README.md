@@ -10,8 +10,18 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 | quiz-igiena.html | Igienă | 160 |
 | quiz-fiziologie-examen.html | Fiziologie | 361 |
 | quiz-biostatistica-examen.html | Biostatistică | 477 |
+| quiz-biostatistica-trenajor.html | Biostatistică · Trenajor | 465 |
 
 ## Istoric modificări
+
+### 2026-12-16 · Biostatistică · Trenajor (quiz nou, 465 de întrebări)
+- Fișier nou `quiz-biostatistica-trenajor.html`, făcut din PDF-ul „Biostatistika voprosy s otvetami” (trenajor în rusă, 465 de întrebări: 380 din lista catedrei + 85 în afara ei). Toate întrebările și variantele au fost traduse în română de Claude; ordinea variantelor e aceeași ca în PDF, iar răspunsurile corecte sunt cele marcate cu verde acolo. CS/CM după numărul de răspunsuri corecte.
+- Fiecare întrebare are o etichetă cu sursa: „Lista catedrei nr. X” (cu „variantă” unde PDF-ul o marca așa) sau „În afara listei”. La întrebările al căror răspuns a fost „formulat după teorie” în PDF apare o explicație care spune asta.
+- 7 categorii, după secțiunile din PDF: variabile și scale; prezentarea grafică și forma distribuției; statistica descriptivă; indicatori relativi și standardizare; corelația și regresia; eșantion, probabilitate și ipoteze; metodologia și designul studiilor. Întrebările „în afara listei” (381–465) au fost puse la tema potrivită.
+- Imagini: 32 de grafice originale (etichete deja în română) incluse ca WebP. Din ele a fost tăiată nota de traducere în rusă de dedesubt, iar eticheta engleză „Frequency” de la histogramele 407, 408, 409, 411 și 412 a fost înlocuită cu „Frecvența”. Tabelele refăcute în rusă (standardizare 422–428, tabelul 2×2 la 450–452) și schemele (incidența la 453–454, designul studiilor la 455–459) au fost redesenate în română ca tabele HTML și desene SVG.
+- Aceeași interfață ca celelalte quiz-uri, cu butonul „Pagina principală”. `KEY` = `biostatistica-trenajor-v1` (progres separat de quiz-ul de examen).
+- În `index.html`: card nou „Biostatistică · Trenajor” (culoare `#6a4fc0`, iconița `chart`).
+- Atenție: unele răspunsuri din trenajor diferă de quiz-ul de examen (ex. r = −0,6 e „medie” în trenajor) — vezi intrarea de mai jos despre comparație.
 
 ### 2026-12-16 · Biostatistică: comparație cu „Biostatistika voprosy s otvetami” (465 de întrebări, RU) și 6 corecturi
 - Alex a trimis un PDF în rusă cu 465 de întrebări (un „trenajor”), cu răspunsurile marcate cu verde (380 din lista catedrei + 85 în afara ei). Claude a potrivit fiecare întrebare cu quiz-ul: 414 întrebări rusești au corespondent în quiz; 51 nu au (printre ele, cele 13 enunțuri din culegere care lipseau din quiz: regresiile, validitatea, scopul/obiectivele etc.); 25 de întrebări din quiz (nr. 313–338, fără 325) nu apar în PDF.
