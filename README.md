@@ -14,6 +14,9 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-16 · Biostatistică · culori ca la celelalte quiz-uri
+- În `quiz-biostatistica-examen.html` și `quiz-biostatistica-trenajor.html` am înlocuit paleta albastru-indigo cu cea verde din celelalte quiz-uri (accent `#0d6b60`, mod întunecat `#3fc0ae`). Acum eticheta CS e verde și CM e albastră (`#2c5ea8`), la fel ca în Psihologie, Igienă și celelalte quiz-uri. Culorile confetti-urilor au fost aliniate și ele.
+
 ### 2026-12-16 · Biostatistică · comparație cu „examen_biostat_doc.pdf”
 - Comparat PDF-ul `examen_biostat_doc.pdf` (402 întrebări în română, răspunsurile corecte marcate cu bold) cu `quiz-biostatistica-trenajor.html`. Toate cele 402 au corespondent în trenajor: 351 au același enunț, iar 51 sunt variante cu alte cifre (populații, rate, AR, r, CV, boxplot, valori t, standardizare). 72 de întrebări din trenajor nu apar în PDF.
 - Trenajor, întrebarea 169 (r = −0,60): răspunsul a devenit „negativă + puternică” (înainte „medie”), cum e în PDF (întrebările 222 și 224). Așa era deja în quiz-ul de examen, după corecturile din poze.

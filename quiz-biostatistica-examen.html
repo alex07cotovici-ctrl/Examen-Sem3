@@ -9,8 +9,8 @@
 /* Layout: one 760px study column; colour code drives state — red = wrong, teal = saved / CM, amber = marked, indigo = accent, green = correct */
 :root{
  --bg:#eef3f1;--surface:#ffffff;--sunk:#e3ebe8;--ink:#13201e;--mute:#5a6b67;--line:#d3ddd9;
- --accent:#3b4cc0;--accent-ink:#ffffff;--accent-soft:#dfe3fa;
- --art:#c0364a;--art-soft:#f8dfe3;--vein:#0e7c86;--vein-soft:#d4eef0;--nerve:#c08a0c;--nerve-soft:#f7ecc9;
+ --accent:#0d6b60;--accent-ink:#ffffff;--accent-soft:#d5ebe6;
+ --art:#bf3445;--art-soft:#f8dfe2;--vein:#2c5ea8;--vein-soft:#dce6f6;--nerve:#c9960c;--nerve-soft:#f7ecc9;
  --ok:#16795a;--ok-soft:#d8f0e5;
  --shadow:0 1px 2px rgba(19,32,30,.06),0 8px 24px rgba(19,32,30,.07);
  --f-display:"Bricolage Grotesque","Figtree",system-ui,sans-serif;
@@ -20,13 +20,13 @@
  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
  --bg:#0c1514;--surface:#13201e;--sunk:#0f1a19;--ink:#e2ebe8;--mute:#93a5a0;--line:#263633;
- --accent:#8c9cff;--accent-ink:#0c1030;--accent-soft:#222a55;
- --art:#f0717e;--art-soft:#3e1b21;--vein:#4fc6cf;--vein-soft:#123a3d;--nerve:#e8c14e;--nerve-soft:#3a3010;
+ --accent:#3fc0ae;--accent-ink:#06201c;--accent-soft:#143a35;
+ --art:#f0717e;--art-soft:#3e1b21;--vein:#86aef0;--vein-soft:#18284a;--nerve:#e8c14e;--nerve-soft:#3a3010;
  --ok:#4fd19f;--ok-soft:#123a2c;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.35);color-scheme:dark}}
 :root[data-theme="dark"]{
  --bg:#0c1514;--surface:#13201e;--sunk:#0f1a19;--ink:#e2ebe8;--mute:#93a5a0;--line:#263633;
- --accent:#8c9cff;--accent-ink:#0c1030;--accent-soft:#222a55;
- --art:#f0717e;--art-soft:#3e1b21;--vein:#4fc6cf;--vein-soft:#123a3d;--nerve:#e8c14e;--nerve-soft:#3a3010;
+ --accent:#3fc0ae;--accent-ink:#06201c;--accent-soft:#143a35;
+ --art:#f0717e;--art-soft:#3e1b21;--vein:#86aef0;--vein-soft:#18284a;--nerve:#e8c14e;--nerve-soft:#3a3010;
  --ok:#4fd19f;--ok-soft:#123a2c;--shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.35);color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
 html{font-size:var(--fs);-webkit-text-size-adjust:100%}
@@ -397,7 +397,7 @@ applySet();
 /* screens */
 function scr(id){["home","view","quiz"].forEach(x=>$(x).hidden=x!==id);$("view").classList.remove("testing");stopTimer();window.scrollTo(0,0)}
 function toast(t){const e=document.createElement("div");e.className="toast";e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}
-function boom(n=60){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const c=["#3b4cc0","#c0364a","#0e7c86","#c08a0c","#8c9cff"];
+function boom(n=60){if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;const c=["#0d6b60","#bf3445","#2c5ea8","#c9960c","#3fc0ae"];
  for(let k=0;k<n;k++){const e=document.createElement("i");e.className="cf";e.style.left=Math.random()*100+"vw";e.style.background=c[k%c.length];e.style.setProperty("--dx",(Math.random()*160-80)+"px");e.style.animationDelay=Math.random()*.5+"s";document.body.appendChild(e);setTimeout(()=>e.remove(),3000)}}
 function hdr(t,back){return `<div class="ph"><button class="btn ghost icon-btn" data-back aria-label="Înapoi">${ic("back")}</button><h2>${t}</h2></div>`}
 function wireBack(fn){document.querySelectorAll("#view [data-back]").forEach(b=>b.onclick=fn||home)}
