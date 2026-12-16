@@ -13,6 +13,26 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-16 · Biostatistică: corecturi la 15 grile
+Corecturi cerute de Alex (din capturi de ecran cu răspunsurile corecte):
+- Nr. 31 (scalele pentru care ORDONAREA are sens): corecte acum ordinal, de interval **și de raport** (înainte lipsea „de raport”).
+- Nr. 43 (Scorul Apgar): ordinală + **calitativă nealternativă** (înainte: calitativă alternativă).
+- Nr. 45 (Nivelul de colesterol): raport + **cantitativă continuă** (înainte: cantitativă discretă).
+- Nr. 46 (Prezența diareii): nominală + **calitativă alternativă** (înainte: calitativă nealternativă).
+- Nr. 47 (Vârsta de debut a cancerului mamar): raport + **cantitativă continuă** (înainte: cantitativă discretă).
+- Nr. 52 (Venitul pacientului pe categorii): ordinală + **calitativă nealternativă** (înainte: calitativă alternativă).
+- Nr. 76: „asimetrie pozitivă” **și** „asimetrică pe dreapta” corecte (sinonime); grila devine CM.
+- Nr. 77: „asimetrie negativă” **și** „asimetrică spre stânga” corecte (sinonime); grila devine CM.
+- Nr. 83: „moda” **și** „modul” corecte (sinonime); grila devine CM.
+- Nr. 183 (distribuțiile A și B din imagine): corecte acum „simetrice”, „variabilitatea diferă”, „tendința centrală e aceeași” (înainte era marcat „variabilitatea e aceeași” în loc de „diferă”).
+- Nr. 208 (nor de puncte din stânga jos în dreapta sus): **pozitivă** (înainte era marcat „negativă”, greșit).
+- Nr. 215 (condițiile Spearman): scos „corelație liniară” din răspunsurile corecte; rămân 2 ordinale, ordinală + numerică, 2 numerice asimetrice.
+- Nr. 222 (r = −0,6, CM): negativă + **puternică** (înainte: medie).
+- Nr. 223 (r = −0,6, CS): **corelație puternică** (înainte: medie).
+- Nr. 78 („Statistica descriptivă este prezentată prin…”): un coleg a observat că la nr. 79 „rata” e corectă, iar la 78 nu. Pentru consecvență, la 78 „rata” e acum marcată corectă (media, mediana, modul, rata). Decizie luată de Claude: statistica descriptivă include atât măsurile tendinței centrale, cât și mărimile relative. De verificat în manual.
+- Explicații noi (apar doar după verificare) la nr. 76, 77, 78, 79, 83 și 231–234. La 231–234 (|r| = 0,85): după scara din curs e „foarte puternică”, dar varianta nu există, deci rămâne „puternică”.
+- Progresul salvat rămâne; grilele corectate se evaluează după noile răspunsuri.
+
 ### 2026-12-13 · Psihologie medicală: corecturi la grilele 24 și 217
 - Nr. 24 („Marcați metodele de cercetare în psihologie”, CM): „analiza statistică a datelor” nu mai e marcată corectă. Corecte rămân „studiul de caz”, „experimentul” și „observarea”. Explicația a fost actualizată.
 - Nr. 217 („Care dintre următorii factori psihologici influențează comunicarea?”, CM): „cultura” nu mai e marcată corectă. Corecte rămân „inteligența” și „emoțiile”. Explicația a fost actualizată (anturajul, cultura și statutul social sunt factori socio-culturali).
