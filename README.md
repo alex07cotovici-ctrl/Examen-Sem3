@@ -13,6 +13,11 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-18 · Nursing: verificat și cu slide-urile prelegerilor
+- Răspunsurile au fost verificate și în prezentările trimise de Alex: cursul 1 (educația interprofesională, comunicarea), cursul 2 (activitatea în echipă, responsabilitatea socială), cursul 3 (ființa umană, umanismul), cursul 5 (nutriționistul și reabilitologul) și cursul 7 (psihologul).
+- Toate întrebările din aceste teme se potrivesc cu slide-urile, așa că nu a fost nevoie de corecturi. S-au actualizat doar explicațiile și nota la 36 și 39.
+- Prelegerile cu modelele SBAR/SAED/LEARN/RESPECT, modelul în 4 dimensiuni, rolul asistentului și al farmacistului nu au fost trimise; acolo s-au folosit ghidul și cursul universitar.
+
 ### 2026-12-18 · Biostatistică: rămâne doar trenajorul
 - Șters `quiz-biostatistica-examen.html` (477 de grile) și cardul lui din `index.html`, la cererea lui Alex.
 - `quiz-biostatistica-trenajor.html` a fost redenumit `quiz-biostatistica.html`. Titlul paginii și cel de sus sunt acum simplu „Biostatistică” (fără „Trenajor”). Pe cardul din `index.html`: titlul „Biostatistică”, subtitlul „Examen · 465 de întrebări din trenajor”.
