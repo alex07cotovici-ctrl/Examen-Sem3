@@ -13,6 +13,12 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-18 · Igienă: 32 de grile noi (160 → 192)
+- Adăugate la sfârșitul quiz-ului (nr. 161–192) grile pentru enunțurile de examen care nu aveau grilă, găsite în două culegeri vechi trimise de Alex: „Igiena-teste.pdf” (scanat, răspunsuri marcate de mână; capitolul Igiena apei tipărit cu [x] și trimiteri la manual) și „Teste la Igiena generală 2018” (fără răspunsuri).
+- Teme: bacteriotoxicoze și micotoxicoze (161–166), prevenția primară, etapele profilaxiei, profilaxia secundară, normarea igienică (167–170), aclimatizarea, umiditatea scăzută, boala de altitudine (171, 172, 177), metabolismul bazal, valoarea energetică a glucidelor și lipidelor, surplusul de proteine (173–176), igiena apei: epidemii hidrice, boli hidrice, forme de manifestare, dezinfecție, surse de poluare, ape de suprafață, profilaxie, metode speciale de tratare, coagulare, gustul sărat și amar (178–192).
+- La 191–192 (gust sărat/amar) culegerea 2018 nu are răspunsuri: au fost rezolvate după manual (cloruri → sărat, sulfat de magneziu → amar). Varianta d dublată din original („cloruri de natriu”) a fost înlocuită cu „cloruri de calciu”.
+- Cardul de pe pagina principală arată acum 192 de întrebări; cheia de progres (`igiena-examen-v2`) a rămas aceeași.
+
 ### 2026-12-18 · Nursing: verificat cu prelegerile 4 și 6
 - Verificate cu prelegerea 4 (rolul, funcțiile și competențele asistentului medical) și prelegerea 6 (rolul farmacistului), trimise de Alex. Întrebările 75–94 se potrivesc cu slide-urile.
 - La 91 slide-ul 9 (Legea activității farmaceutice, art. 3) confirmă că „farmacii comunitare” e corectă: nota de verificat a fost scoasă și explicația rescrisă. Explicații noi și la 83 și 84.
