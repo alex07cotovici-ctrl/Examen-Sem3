@@ -13,6 +13,11 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-18 · Nursing: verificat cu prelegerile 4 și 6
+- Verificate cu prelegerea 4 (rolul, funcțiile și competențele asistentului medical) și prelegerea 6 (rolul farmacistului), trimise de Alex. Întrebările 75–94 se potrivesc cu slide-urile.
+- La 91 slide-ul 9 (Legea activității farmaceutice, art. 3) confirmă că „farmacii comunitare” e corectă: nota de verificat a fost scoasă și explicația rescrisă. Explicații noi și la 83 și 84.
+- Ghidul „Suport practic pentru tehnicile de examinare a adultului în sala de triaj” a fost citit, dar nu schimbă nimic: culegerea trimite la ghidul Titircă pentru valorile normale (ex. frecvența respiratorie 16–18/min).
+
 ### 2026-12-18 · Nursing: verificat și cu slide-urile prelegerilor
 - Răspunsurile au fost verificate și în prezentările trimise de Alex: cursul 1 (educația interprofesională, comunicarea), cursul 2 (activitatea în echipă, responsabilitatea socială), cursul 3 (ființa umană, umanismul), cursul 5 (nutriționistul și reabilitologul) și cursul 7 (psihologul).
 - Toate întrebările din aceste teme se potrivesc cu slide-urile, așa că nu a fost nevoie de corecturi. S-au actualizat doar explicațiile și nota la 36 și 39.
