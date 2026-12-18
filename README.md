@@ -13,6 +13,13 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-18 · Igienă: încă 8 grile (192 → 200)
+- Adăugate grilele 193–200 din documentul de răspunsuri „LEO FINITA” (făcut de studenți pe lista celor 285 de enunțuri), doar pentru enunțurile care nu aveau încă grilă și la care documentul are variante a–e.
+- Cu răspuns marcat în document: 197 (criteriile valorii nutritive), 198 (ionii negativi), 199 (viteza mare a aerului), 200 (alimentația calitativ neadecvată).
+- Cu variante nemarcate, rezolvate după manual: 193 (riscul pentru sănătate), 194 (mediul extern), 195 (căile de pătrundere a agenților nocivi), 196 (metodele de cercetare în igienă).
+- Restul răspunsurilor din document sunt scrise liber (fără variante), așa că nu au fost transformate în grile.
+- Cardul de pe pagina principală arată 200 de întrebări.
+
 ### 2026-12-18 · Igienă: 32 de grile noi (160 → 192)
 - Adăugate la sfârșitul quiz-ului (nr. 161–192) grile pentru enunțurile de examen care nu aveau grilă, găsite în două culegeri vechi trimise de Alex: „Igiena-teste.pdf” (scanat, răspunsuri marcate de mână; capitolul Igiena apei tipărit cu [x] și trimiteri la manual) și „Teste la Igiena generală 2018” (fără răspunsuri).
 - Teme: bacteriotoxicoze și micotoxicoze (161–166), prevenția primară, etapele profilaxiei, profilaxia secundară, normarea igienică (167–170), aclimatizarea, umiditatea scăzută, boala de altitudine (171, 172, 177), metabolismul bazal, valoarea energetică a glucidelor și lipidelor, surplusul de proteine (173–176), igiena apei: epidemii hidrice, boli hidrice, forme de manifestare, dezinfecție, surse de poluare, ape de suprafață, profilaxie, metode speciale de tratare, coagulare, gustul sărat și amar (178–192).
