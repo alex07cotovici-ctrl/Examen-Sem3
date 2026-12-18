@@ -14,6 +14,13 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-18 · Nursing: răspunsuri verificate în ghid și în curs
+- Răspunsurile din `quiz-nursing.html` au fost verificate în „Ghid de nursing cu tehnici de evaluare și îngrijiri corespunzătoare nevoilor fundamentale, vol. I” (L. Titircă) și în cursul universitar USMF „Abilități practice de îngrijire în nursing. Educație interprofesională” (Chișinău, 2024), trimise de Alex.
+- Răspunsuri schimbate după surse: 126, 145, 171, 172, 173, 180, 188, 192, 193, 239, 240, 242, 245, 274, 284, 285, 297, 304 (plus explicațiile la 80 și 91).
+- Răspunsuri readuse la cheia veche, pentru că sursele o confirmă: 280 (hipertrofia musculară e în ghid) și 320.
+- Confirmate de surse (nota de verificat a fost scoasă): 239, 320, 345.
+- Întrebările care vin doar din slide-urile prelegerilor (de ex. Himmelman, LEARN/RESPECT, responsabilitatea socială 55–64, umanism 65–74, psiholog 115–124, reabilitare 98–114) nu apar în ghid sau în curs; acolo răspunsurile au rămas cele de dinainte.
+
 ### 2026-12-18 · Nursing înlocuit cu culegerea 2026
 - `quiz-nursing.html` are acum cele 347 de întrebări din culegerea nouă „Teste RO APIN.EI 2026” (modulul „Abilități practice de îngrijire în nursing. Educație interprofesională”), în locul celor 333 din culegerea veche (2023).
 - Culegerea nouă nu are răspunsuri. 247 de întrebări erau identice cu cele vechi și au primit răspunsul din quiz-ul vechi; restul (întrebările noi, cele modificate și cele în care cheia veche era greșită) au fost rezolvate după Ghidul de nursing (L. Titircă) și prelegeri, fiecare cu explicație.
