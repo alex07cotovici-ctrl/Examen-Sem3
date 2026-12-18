@@ -9,10 +9,14 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 | quiz-psihologie-examen.html | Psihologie medicală | 300 |
 | quiz-igiena.html | Igienă | 160 |
 | quiz-fiziologie-examen.html | Fiziologie | 361 |
-| quiz-biostatistica-examen.html | Biostatistică | 477 |
-| quiz-biostatistica-trenajor.html | Biostatistică · Trenajor | 465 |
+| quiz-biostatistica.html | Biostatistică | 465 |
 
 ## Istoric modificări
+
+### 2026-12-18 · Biostatistică: rămâne doar trenajorul
+- Șters `quiz-biostatistica-examen.html` (477 de grile) și cardul lui din `index.html`, la cererea lui Alex.
+- `quiz-biostatistica-trenajor.html` a fost redenumit `quiz-biostatistica.html`. Titlul paginii și cel de sus sunt acum simplu „Biostatistică” (fără „Trenajor”). Pe cardul din `index.html`: titlul „Biostatistică”, subtitlul „Examen · 465 de întrebări din trenajor”.
+- `KEY`-ul a rămas `biostatistica-trenajor-v1`, ca să nu se piardă progresul salvat.
 
 ### 2026-12-18 · Nursing: răspunsuri verificate în ghid și în curs
 - Răspunsurile din `quiz-nursing.html` au fost verificate în „Ghid de nursing cu tehnici de evaluare și îngrijiri corespunzătoare nevoilor fundamentale, vol. I” (L. Titircă) și în cursul universitar USMF „Abilități practice de îngrijire în nursing. Educație interprofesională” (Chișinău, 2024), trimise de Alex.
