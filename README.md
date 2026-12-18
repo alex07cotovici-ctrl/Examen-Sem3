@@ -5,7 +5,7 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 | Fișier | Materie | Întrebări |
 |---|---|---|
 | quiz-anatomie-completa.html | Anatomie | 1424 |
-| quiz-nursing.html | Nursing | 333 |
+| quiz-nursing.html | Nursing | 347 |
 | quiz-psihologie-examen.html | Psihologie medicală | 300 |
 | quiz-igiena.html | Igienă | 160 |
 | quiz-fiziologie-examen.html | Fiziologie | 361 |
@@ -13,6 +13,14 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 | quiz-biostatistica-trenajor.html | Biostatistică · Trenajor | 465 |
 
 ## Istoric modificări
+
+### 2026-12-18 · Nursing înlocuit cu culegerea 2026
+- `quiz-nursing.html` are acum cele 347 de întrebări din culegerea nouă „Teste RO APIN.EI 2026” (modulul „Abilități practice de îngrijire în nursing. Educație interprofesională”), în locul celor 333 din culegerea veche (2023).
+- Culegerea nouă nu are răspunsuri. 247 de întrebări erau identice cu cele vechi și au primit răspunsul din quiz-ul vechi; restul (întrebările noi, cele modificate și cele în care cheia veche era greșită) au fost rezolvate după Ghidul de nursing (L. Titircă) și prelegeri, fiecare cu explicație.
+- Corecturi față de cheia veche (ex.): 115, 181, 219, 229, 265 (abducție), 266 (flexie/extensie), 280, 146 (diagnosticul de nursing se pune la analiza datelor).
+- Întrebări cu notă (marcate CS în culegere dar cu mai multe răspunsuri corecte, sau de verificat la curs): 18, 36, 123, 146, 159, 239, 278, 296, 320, 345. Întrebările 123, 159 și 296 sunt puse ca CM în quiz.
+- Întrebările noi: tema „Responsabilitatea socială a echipelor medicale” (55–64) și altele din procesul de nursing (128–162).
+- `KEY` schimbat din `nursing-apin-v1` în `nursing-apin-2026` (progresul vechi nu se mai aplică, întrebările sunt altele). În `index.html`, cardul de nursing: `key` nou, `n:347`, subtitlul „Examen · culegerea 2026”. Pe pagina quiz-ului, textul de sus spune acum „347 de întrebări din culegerea 2026, rezolvate”.
 
 ### 2026-12-16 · Biostatistică · Trenajor: schemele și tabelele în verde
 - În `quiz-biostatistica-trenajor.html`, schemele și tabelele refăcute în română (standardizare, tabel 2×2, incidență, designul studiilor, diagramele cu bare) erau desenate în albastru (`#2d5b8c`, `#5b7fa6`). Acum sunt în verdele celorlalte quiz-uri (`#0d6b60`, `#4f9a8e`, fundal `#e3efec`). Graficele originale (imaginile WebP) au rămas neschimbate.
