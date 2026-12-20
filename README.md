@@ -13,6 +13,13 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-20 · Igienă: quiz-ul are exact 285 de grile, câte una pentru fiecare enunț (300 → 285)
+- Fiecare grilă corespunde acum unui singur enunț din documentul de examen, iar numărul grilei = numărul enunțului (1–285). Au fost scoase grilele în plus (unde un enunț avea 2–3 grile).
+- Ordinea de preferință pentru fiecare enunț: grila din culegerea veche (variante originale) → grilele adăugate din culegerile vechi/documentul colegilor → grilele din testele GoConqr IG1–IG10.
+- Unde două enunțuri au același text (ex. 15/16 „Consecințele subnutriției”, 149/257 apa dură, 156/176 acțiunile directe ale poluării, 187/188 grupele de poluanți), fiecare are o grilă diferită.
+- Verificare după manual (Bahnarel, 2022): 259 (boli parazitare hidrice) înlocuită cu varianta amibiază, lamblioza, balantidioza (grila veche marca difilobotrioza și teniidoza, care se transmit prin alimente); 180 (boala Urov) rămâne „stronțiu”, cum scrie în manual (GoConqr greșea cu seleniul); 101, 103, 264 înlocuite cu grile care răspund exact la enunț.
+- Cardul de pe pagina principală arată 285 de întrebări.
+
 ### 2026-12-20 · Igienă: grile pentru toate cele 100 de enunțuri rămase (200 → 300)
 - Adăugate grilele 201–300, câte una pentru fiecare din cele 100 de enunțuri de examen care nu aveau grilă. Acum toate cele 285 de enunțuri au cel puțin o grilă.
 - Sursa variantelor: testele GoConqr „IG1”–„IG10” (autor Ion Hariton), care acoperă cele 285 de enunțuri. Variantele greșite din aceste teste sunt inventate (nu sunt de la catedră).
