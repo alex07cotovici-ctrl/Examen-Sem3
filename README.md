@@ -13,6 +13,12 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-20 · Igienă: corectate grilele 128, 135, 138, 192
+- 128 (dereglările date de elementele din apă): adăugată și „hipomicroelementoză” la răspunsurile corecte (acum A, B, C, D), conform manualului: elementele din apă dau hipo- și hipermicroelementoze, intoxicații, boli endemice.
+- 135 (fierul în apă): răspuns schimbat în „modifică calitățile organoleptice”, tip CS (ca în culegerea 2018). Manualul: apa cu fier mult nu prezintă pericol fiziologic sau toxicologic. Înainte erau marcate greșit „acțiune toxică” și „anemie”.
+- 138 (cauza gușei endemice): răspunsul rămâne „alimente cu carență de iod”; explicația rescrisă (iodul vine mai ales din hrană).
+- 192 (gustul amar): tipul schimbat din CM în CS, fiindcă are un singur răspuns corect.
+
 ### 2026-12-18 · Igienă: încă 8 grile (192 → 200)
 - Adăugate grilele 193–200 din documentul de răspunsuri „LEO FINITA” (făcut de studenți pe lista celor 285 de enunțuri), doar pentru enunțurile care nu aveau încă grilă și la care documentul are variante a–e.
 - Cu răspuns marcat în document: 197 (criteriile valorii nutritive), 198 (ionii negativi), 199 (viteza mare a aerului), 200 (alimentația calitativ neadecvată).
