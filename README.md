@@ -13,6 +13,9 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-20 · Igienă: corectată grila 259
+- 259 (bolile parazitare de natură hidrică): adăugată „trihomoniaza” la răspunsurile corecte (acum amibiaza, lamblioza, balantidioza, trihomoniaza), ca la grila 75. Sursa: lista din prelegere (amibiaza, lambliaza, tricomoniaza, strongiloidoza, geohelmintiazele etc.) și culegerea veche („Sursa – curs”, trihomoniaza marcată).
+
 ### 2026-12-20 · Igienă: quiz-ul are exact 285 de grile, câte una pentru fiecare enunț (300 → 285)
 - Fiecare grilă corespunde acum unui singur enunț din documentul de examen, iar numărul grilei = numărul enunțului (1–285). Au fost scoase grilele în plus (unde un enunț avea 2–3 grile).
 - Ordinea de preferință pentru fiecare enunț: grila din culegerea veche (variante originale) → grilele adăugate din culegerile vechi/documentul colegilor → grilele din testele GoConqr IG1–IG10.
