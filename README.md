@@ -13,6 +13,10 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-21 · Igienă: „Mod test” cu verificare pe loc
+- În ecranul „Mod test” e o bifă nouă: „Verifică pe loc”. Cu ea bifată, testul ia N întrebări la întâmplare (10/20/30/50/100) din categoriile alese și le deschide în modul obișnuit: apeși „Verifică” și vezi imediat răspunsul corect și explicația, cu scorul în bara de sus.
+- Fără bifă, testul funcționează ca înainte (răspunsurile se văd la final, cu cronometru opțional). Cu „Verifică pe loc” cronometrul e ascuns.
+
 ### 2026-12-21 · Igienă: corectate grilele 215 și 243 (la cererea lui Alex)
 - 215 (organizațiile mondiale din domeniul calității alimentelor): scoasă „OIM”; corecte acum OMS, FAO, Comisia Codex Alimentarius.
 - 243 (rolurile substanțelor nutritive, determinante ale calității nutriționale): scos „rol senzorial”; corecte acum rol plastic, energetic, catalitic.
