@@ -13,6 +13,12 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-21 · Toate quiz-urile: „Verifică pe loc” în Mod test + filtrul „Fără imagine”
+- Anatomie, biostatistică, fiziologie, igienă, nursing, psihologie: în „Mod test” există bifa „Verifică pe loc”. Cu ea, testul ia N întrebări la întâmplare (de ex. 30) din categoriile alese și le arată cu verificare imediată (răspuns corect + explicație după fiecare). Fără bifă, testul rămâne cu rezultatele la final.
+- Filtrul din quiz (butonul cu filtre) are opțiunea „Fără imagine” la quiz-urile cu imagini (anatomie, fiziologie; biostatistica o avea deja ca „Fără imagini”).
+- Biostatistică: scos comutatorul „Fără imagini” de pe pagina principală (acum e doar în filtre); setarea salvată veche e resetată, ca să nu ascundă întrebări.
+- **Șablon pentru quiz-urile viitoare:** toate quiz-urile noi se fac pe acest șablon (mod test cu „Verifică pe loc”, filtru „Fără imagine” în filtre, fără comutator de imagini pe pagina principală).
+
 ### 2026-12-21 · Igienă: „Mod test” cu verificare pe loc
 - În ecranul „Mod test” e o bifă nouă: „Verifică pe loc”. Cu ea bifată, testul ia N întrebări la întâmplare (10/20/30/50/100) din categoriile alese și le deschide în modul obișnuit: apeși „Verifică” și vezi imediat răspunsul corect și explicația, cu scorul în bara de sus.
 - Fără bifă, testul funcționează ca înainte (răspunsurile se văd la final, cu cronometru opțional). Cu „Verifică pe loc” cronometrul e ascuns.
