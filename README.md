@@ -13,6 +13,12 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-20 · Igienă: grile pentru toate cele 100 de enunțuri rămase (200 → 300)
+- Adăugate grilele 201–300, câte una pentru fiecare din cele 100 de enunțuri de examen care nu aveau grilă. Acum toate cele 285 de enunțuri au cel puțin o grilă.
+- Sursa variantelor: testele GoConqr „IG1”–„IG10” (autor Ion Hariton), care acoperă cele 285 de enunțuri. Variantele greșite din aceste teste sunt inventate (nu sunt de la catedră).
+- Răspunsurile corecte au fost verificate după manual (Bahnarel, 2022), prelegeri și prezentări, nu preluate orbește. Corecturi față de GoConqr: textele de tip „(conform E)”, „(valoarea din E)”, „potrivit documentului auxiliar” au fost curățate; la 131/132 (E. coli, vibrion holeric) explicația dă valorile din tabelul lui Mileavski (2–262 și 4–28 de zile); la 284 (virusurile) varianta corectă e „câteva luni (până la 100–200 de zile)”; la 202 (compensarea sub 16% O₂) explicația urmează manualul.
+- Ordinea variantelor e amestecată (fixă pentru fiecare grilă). Cardul de pe pagina principală arată 300 de întrebări.
+
 ### 2026-12-20 · Igienă: corectată grila 53
 - 53 (formele etiologice ale subnutriției): scoasă „ateroscleroza” din răspunsurile corecte; acum: gușa endemică, rahitismul, avitaminozele. Conform manualului (Bahnarel, 2022) și prelegerii „Patologiile alimentare”, ateroscleroza e consecință a hiperalimentației, nu formă a subnutriției.
 
