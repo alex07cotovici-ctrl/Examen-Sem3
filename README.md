@@ -13,6 +13,10 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-21 · Igienă: corectate grilele 215 și 243 (la cererea lui Alex)
+- 215 (organizațiile mondiale din domeniul calității alimentelor): scoasă „OIM”; corecte acum OMS, FAO, Comisia Codex Alimentarius.
+- 243 (rolurile substanțelor nutritive, determinante ale calității nutriționale): scos „rol senzorial”; corecte acum rol plastic, energetic, catalitic.
+
 ### 2026-12-20 · Igienă: corectată grila 259
 - 259 (bolile parazitare de natură hidrică): adăugată „trihomoniaza” la răspunsurile corecte (acum amibiaza, lamblioza, balantidioza, trihomoniaza), ca la grila 75. Sursa: lista din prelegere (amibiaza, lambliaza, tricomoniaza, strongiloidoza, geohelmintiazele etc.) și culegerea veche („Sursa – curs”, trihomoniaza marcată).
 
