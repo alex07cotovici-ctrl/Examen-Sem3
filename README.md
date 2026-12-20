@@ -13,6 +13,9 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-20 · Igienă: corectată grila 53
+- 53 (formele etiologice ale subnutriției): scoasă „ateroscleroza” din răspunsurile corecte; acum: gușa endemică, rahitismul, avitaminozele. Conform manualului (Bahnarel, 2022) și prelegerii „Patologiile alimentare”, ateroscleroza e consecință a hiperalimentației, nu formă a subnutriției.
+
 ### 2026-12-20 · Igienă: corectate grilele 128, 135, 138, 192
 - 128 (dereglările date de elementele din apă): adăugată și „hipomicroelementoză” la răspunsurile corecte (acum A, B, C, D), conform manualului: elementele din apă dau hipo- și hipermicroelementoze, intoxicații, boli endemice.
 - 135 (fierul în apă): răspuns schimbat în „modifică calitățile organoleptice”, tip CS (ca în culegerea 2018). Manualul: apa cu fier mult nu prezintă pericol fiziologic sau toxicologic. Înainte erau marcate greșit „acțiune toxică” și „anemie”.
