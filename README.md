@@ -13,6 +13,12 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-21 · Toate quiz-urile: „Revizuire inteligentă” = cele mai greșite întrebări
+- „Revizuire inteligentă” deschide acum până la 30 de întrebări pe care persoana care folosește quiz-ul (progresul din browserul ei) le-a greșit de cele mai multe ori. Ordinea: numărul de greșeli (descrescător), apoi proporția greșit/total, apoi cele cu mai puține răspunsuri corecte.
+- Insigna de pe pagina principală arată câte astfel de întrebări sunt (max. 30). Dacă nu există greșeli, apare un mesaj.
+- Diferența față de „Greșelile mele”: acolo apar doar întrebările greșite ultima dată; aici contează de câte ori ai greșit-o în total, chiar dacă între timp ai răspuns-o corect.
+- Face parte din șablonul pentru quiz-urile viitoare.
+
 ### 2026-12-21 · Toate quiz-urile: „Doar întrebări neparcurse” în Mod test
 - În „Mod test” e o bifă nouă: „Doar întrebări neparcurse” (afișează și câte au rămas). Cu ea, testul alege întrebările doar dintre cele la care nu ai răspuns încă niciodată. Merge împreună cu „Verifică pe loc” și cu testul clasic.
 - Dacă ai parcurs deja toate întrebările din categoriile alese, butonul arată „Ai parcurs deja toate întrebările…”.
