@@ -13,6 +13,11 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-21 · Toate quiz-urile: „Doar întrebări neparcurse” în Mod test
+- În „Mod test” e o bifă nouă: „Doar întrebări neparcurse” (afișează și câte au rămas). Cu ea, testul alege întrebările doar dintre cele la care nu ai răspuns încă niciodată. Merge împreună cu „Verifică pe loc” și cu testul clasic.
+- Dacă ai parcurs deja toate întrebările din categoriile alese, butonul arată „Ai parcurs deja toate întrebările…”.
+- Face parte din șablonul pentru quiz-urile viitoare.
+
 ### 2026-12-21 · Toate quiz-urile: „Verifică pe loc” în Mod test + filtrul „Fără imagine”
 - Anatomie, biostatistică, fiziologie, igienă, nursing, psihologie: în „Mod test” există bifa „Verifică pe loc”. Cu ea, testul ia N întrebări la întâmplare (de ex. 30) din categoriile alese și le arată cu verificare imediată (răspuns corect + explicație după fiecare). Fără bifă, testul rămâne cu rezultatele la final.
 - Filtrul din quiz (butonul cu filtre) are opțiunea „Fără imagine” la quiz-urile cu imagini (anatomie, fiziologie; biostatistica o avea deja ca „Fără imagini”).
