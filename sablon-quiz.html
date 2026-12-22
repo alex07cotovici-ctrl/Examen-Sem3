@@ -100,11 +100,13 @@ La TOATE întrebările. Una-două fraze în română, cu diacritice: de ce e cor
   {file:"quiz-materie.html",key:"...",title:"Materie",sub:"Examen · sesiunea ...",n:300,color:"#0d6b60",icon:"book"},
   Pictograme: bone, cross, mind, drop, heart, cell, chart, book. Altă culoare
   decât cele folosite.
+- culori.js (tot în repo) dă culoarea aleasă pe pagina principală. Folosește în
+  quiz doar variabilele de culoare (--accent, --bg...), nu culori fixe.
 - README.md: rând în tabel și intrare nouă SUS în "Istoric modificări".
 - Commit și push. O schimbare de funcție se face în toate quiz-urile și aici.
 
 --- 10. Dacă fișierul e pentru alte persoane ---
-hub:"" și niciun nume, cont sau link al utilizatorului în fișier. Nu îl
+Șterge rândul cu culori.js. hub:"" și niciun nume, cont sau link al utilizatorului în fișier. Nu îl
 prezenta drept document oficial al catedrei.
 
 --- 11. Răspunsul către utilizator ---
@@ -376,7 +378,9 @@ body.focus #fin{flex:none;margin-bottom:8px}
 .qfig{margin:0 0 14px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;overflow-x:auto;color:#222}
 .qtab{border-collapse:collapse;margin:0 auto;font-size:.88rem}.qtab th,.qtab td{border:1px solid #c9cfdc;padding:5px 10px;text-align:center}.qtab th{background:#e3efec;font-weight:600}
 body.focus .qfig{padding:4px;margin-bottom:8px}
-</style></head><body>
+</style>
+<script src="culori.js"></script>
+</head><body>
 
 <!-- HOME -->
 <main class="wrap" id="home">

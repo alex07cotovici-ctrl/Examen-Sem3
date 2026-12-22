@@ -15,6 +15,13 @@ Pentru un quiz nou se folosește `sablon-quiz.html`: are tot codul și, la înce
 
 ## Istoric modificări
 
+### 2026-12-23 · Alegerea culorii pentru tot site-ul
+- Pe pagina principală, jos în dreapta, e un buton rotund cu o paletă. Deschide un geam cu 12 culori: verde (cea de până acum), verde deschis, azuriu, albastru, indigo, violet, roz, roșu, oranj, galben, maro și gri.
+- Culoarea aleasă se aplică imediat pe pagina principală și în toate quiz-urile, și se ține minte în browser (cheia `examen-culoare`). Se schimbă fundalul, cardurile, butoanele, textul, liniile și desenele de la Igienă și Nursing. Fiecare culoare are variantă deschisă și întunecată.
+- Roșu = greșit, verde = corect și galben = marcat rămân la fel în orice culoare.
+- La „Verde”, cardurile materiilor își păstrează culorile lor; la celelalte primesc nuanțe apropiate de culoarea aleasă.
+- Culorile sunt în fișierul nou `culori.js`, folosit de toate paginile și de `sablon-quiz.html`. Ca să adaugi sau să schimbi o culoare, se modifică doar acolo.
+
 ### 2026-12-22 · Șablon gata scris pentru quiz-uri noi
 - Am adăugat `sablon-quiz.html`: un singur fișier cu tot codul quiz-ului și cu instrucțiunile pentru Claude într-un comentariu la început. Se dă lui Claude împreună cu o culegere, iar el completează doar blocul de date (textele, întrebările, imaginile).
 - Capitolele, tipul CS/CM și filtrele pentru imagini se fac singure din date. Dacă deschizi un quiz făcut din șablon cu `#verifica` la finalul adresei, apare lista de probleme din date.
