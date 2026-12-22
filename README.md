@@ -13,6 +13,12 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-22 · Pagina principală: fără „activ …” și fără zile la rând, plus eticheta „Finalizat”
+- Am scos eticheta „activ azi / ieri / acum X zile” de pe fiecare card.
+- Am scos chip-ul „X zile la rând” de sus. A rămas doar „răspunsuri azi”.
+- Când la un quiz toate întrebările sunt știute, cardul arată eticheta verde „✓ Finalizat”, iar butonul se schimbă în „Repetă”.
+- Am făcut coduri de progres „finalizat” pentru Biostatistică (465/465) și Psihologie (300/300). Codul se lipește în quiz, la Setări → Copie de rezervă → Încarcă. Atenție: codul înlocuiește progresul și setările din quiz-ul respectiv. Codurile nu sunt în repo, au fost trimise separat.
+
 ### 2026-12-22 · Tipul CS/CM corectat după numărul de răspunsuri
 - Trei grile aveau tipul greșit și le-am corectat:
   - Nursing 29 (componentele comunicării, „cu excepția”): era CM, acum CS, pentru că are un singur răspuns, D.

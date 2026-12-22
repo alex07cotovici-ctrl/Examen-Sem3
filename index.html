@@ -42,6 +42,7 @@ header p{margin:8px 0 0;color:var(--mute);max-width:46ch}
 .card .sub{font-size:.88rem;color:var(--mute);margin-top:2px}
 .meta{display:flex;gap:8px;flex-wrap:wrap}
 .tag{font:600 .7rem/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border-radius:7px;background:var(--sunk);color:var(--mute)}
+.tag.fin{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
 .bar{height:8px;border-radius:99px;background:var(--sunk);overflow:hidden;display:flex}
 .bar i{display:block;height:100%}
 .bar .k{background:var(--c)}.bar .s{background:color-mix(in srgb,var(--c) 35%,transparent)}
@@ -89,29 +90,23 @@ const ICONS={
 const load=k=>{try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}};
 const dk=o=>{const d=new Date(Date.now()-o*864e5);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function ago(log){
- if(!log)return null;
- for(let o=0;o<365;o++){const t=log[dk(o)];if(t&&(t[0]+t[1])>0)return o===0?"azi":o===1?"ieri":`acum ${o} zile`}
- return null}
-let todayN=0,activeDays=new Set();
+let todayN=0;
 const grid=document.getElementById("grid");
 grid.innerHTML=QUIZZES.map(q=>{
  const st=load(q.key)||{},log=load(q.key+"-log")||{};
  const vals=Object.values(st);
  const seen=vals.filter(h=>h&&(h.c||h.w||h.d)).length, known=vals.filter(h=>h&&h.l===1).length;
  const t=log[dk(0)];if(t)todayN+=t[0]+t[1];
- Object.keys(log).forEach(d=>{const v=log[d];if(v&&v[0]+v[1]>0)activeDays.add(d)});
  const pk=Math.min(100,known/q.n*100),ps=Math.min(100-pk,(seen-known)/q.n*100);
- const last=ago(log);
+ const done=known>=q.n;
  return `<a class="card" href="${esc(q.file)}" style="--c:${esc(q.color)}">
   <div class="top"><div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[q.icon]||ICONS.book}</svg></div>
    <div><h2>${esc(q.title)}</h2><div class="sub">${esc(q.sub)}</div></div></div>
-  <div class="meta"><span class="tag">${q.n} întrebări</span>${last?`<span class="tag">activ ${last}</span>`:""}</div>
+  <div class="meta"><span class="tag">${q.n} întrebări</span>${done?`<span class="tag fin">✓ Finalizat</span>`:""}</div>
   <div class="bar" role="img" aria-label="${known} știute, ${seen} parcurse din ${q.n}"><i class="k" style="width:${pk}%"></i><i class="s" style="width:${ps}%"></i></div>
   <div class="stat"><span><b>${seen}</b> / ${q.n} parcurse</span><span><b>${known}</b> știute</span></div>
-  <div class="go">${seen?"Continuă":"Începe"}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+  <div class="go">${done?"Repetă":seen?"Continuă":"Începe"}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
  </a>`}).join("");
-let streak=0;for(let o=0;o<400;o++){if(activeDays.has(dk(o)))streak++;else if(o>0)break}
-document.getElementById("today").innerHTML=`<span class="chip"><b>${todayN}</b> răspunsuri azi</span><span class="chip"><b>${streak}</b> ${streak===1?"zi":"zile"} la rând</span>`;
+document.getElementById("today").innerHTML=`<span class="chip"><b>${todayN}</b> răspunsuri azi</span>`;
 </script>
 </body></html>
