@@ -11,9 +11,16 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 | quiz-fiziologie-examen.html | Fiziologie | 361 |
 | quiz-biostatistica.html | Biostatistică | 465 |
 
-Regulile după care se face un quiz nou sunt în [GHID-QUIZ.md](GHID-QUIZ.md).
+Pentru un quiz nou se folosește `sablon-quiz.html`: are tot codul și, la început, instrucțiunile pentru Claude.
 
 ## Istoric modificări
+
+### 2026-12-22 · Șablon gata scris pentru quiz-uri noi
+- Am adăugat `sablon-quiz.html`: un singur fișier cu tot codul quiz-ului și cu instrucțiunile pentru Claude într-un comentariu la început. Se dă lui Claude împreună cu o culegere, iar el completează doar blocul de date (textele, întrebările, imaginile).
+- Capitolele, tipul CS/CM și filtrele pentru imagini se fac singure din date. Dacă deschizi un quiz făcut din șablon cu `#verifica` la finalul adresei, apare lista de probleme din date.
+- Butonul „Toate quiz-urile” apare doar dacă `hub` e completat, deci același șablon merge și pentru fișiere separate.
+- Am testat șablonul cu datele de la Nursing (341) și Fiziologie (361, cu imagini).
+- `GHID-QUIZ.md` a fost scos, pentru că regulile lui sunt acum în șablon. Șablonul nu are card pe pagina principală.
 
 ### 2026-12-22 · Ghid pentru Claude: cum se face un quiz
 - Am adăugat `GHID-QUIZ.md`: formatul datelor, ordinea surselor pentru răspunsuri, funcțiile obligatorii, regulile de aspect, publicarea și versiunea de trimis altora.
