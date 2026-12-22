@@ -13,6 +13,23 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-22 · Nursing: răspunsuri actualizate după culegerea corectată 2026
+- Comparată toată culegerea corectată „Teste_nursing_2026.pdf” (347 de întrebări, răspunsurile corecte cu bold) cu quiz-ul. Întrebările și variantele sunt aceleași; diferă răspunsurile la 12 grile, care au fost actualizate după culegerea corectată:
+  - 18 LEARN: A, B, D, E (fără „identifică”)
+  - 36 comunicarea asertivă: B, C, D, E
+  - 81 rolurile asistentului: B, C, D
+  - 91 instituții farmaceutice: A, B, E
+  - 123 psihologul: doar D (acum CS)
+  - 159 nu se referă la cantitatea de urină: doar C, disuria (acum CS)
+  - 188 asistentul și funcțiile vitale: A, C, D, E
+  - 229 starea febrilă, debut, „cu excepția”: B
+  - 245 alimentarea artificială: B, C, E
+  - 278 tipurile de exerciții: A, B, C, D
+  - 284 hiperactivitate: A, B, C, D
+  - 316 nevoia de a comunica: A, B, C
+- La 86, 96 și 310 diferențele erau doar de format (răspunsul e același).
+- Notele vechi la aceste grile au fost scoase; explicațiile rescrise după cheia nouă.
+
 ### 2026-12-21 · Toate quiz-urile: „Revizuire inteligentă” = cele mai greșite întrebări
 - „Revizuire inteligentă” deschide acum până la 30 de întrebări pe care persoana care folosește quiz-ul (progresul din browserul ei) le-a greșit de cele mai multe ori. Ordinea: numărul de greșeli (descrescător), apoi proporția greșit/total, apoi cele cu mai puține răspunsuri corecte.
 - Insigna de pe pagina principală arată câte astfel de întrebări sunt (max. 30). Dacă nu există greșeli, apare un mesaj.
