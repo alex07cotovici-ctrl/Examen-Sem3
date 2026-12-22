@@ -13,6 +13,24 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-22 · Nursing: actualizat după culegerea corectată finală (Teste_nursing_2026_corectat.pdf)
+- Șase întrebări sunt marcate în culegere „ÎNTREBARE SCOASĂ DIN SISTEM”: 18, 130, 141, 239, 251 și 310. Le-am scos din quiz, care are acum 341 de întrebări; numerotarea rămâne cea din culegere.
+- Răspunsuri schimbate după bold-ul din culegerea corectată:
+  - 8 → D (CS)
+  - 36 → A (CS)
+  - 91 → A, B, D, E
+  - 123 → A, B, D
+  - 144 → A, B, D
+  - 145 → A, B, C
+  - 172 → D (hemoptizie)
+  - 229 → A (tegumente calde, roze, umede)
+  - 245 → A, B, C, E
+  - 278 → A, B, C, D, E (B și E identice)
+  - 279 → A, B, C, D
+  - 296 → C (CS)
+- 33 rămâne A, B, C, E. În PDF e bifat A, B, C, D, dar colegul care a făcut culegerea a confirmat pe grup că bifa e greșită și corect e A, B, C, E.
+- Explicațiile acestor grile au fost rescrise.
+
 ### 2026-12-22 · Nursing: răspunsuri actualizate după culegerea corectată 2026
 - Comparată toată culegerea corectată „Teste_nursing_2026.pdf” (347 de întrebări, răspunsurile corecte cu bold) cu quiz-ul. Întrebările și variantele sunt aceleași; diferă răspunsurile la 12 grile, care au fost actualizate după culegerea corectată:
   - 18 LEARN: A, B, D, E (fără „identifică”)
