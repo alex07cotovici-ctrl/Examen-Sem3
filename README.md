@@ -13,6 +13,13 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-22 · Tipul CS/CM corectat după numărul de răspunsuri
+- Trei grile aveau tipul greșit și le-am corectat:
+  - Nursing 29 (componentele comunicării, „cu excepția”): era CM, acum CS, pentru că are un singur răspuns, D.
+  - Nursing 37 (beneficiile comunicării asertive, „cu excepția”): era CM, acum CS, pentru că are un singur răspuns, A.
+  - Biostatistică 412 (distribuția din imagine): era CS, acum CM. „Normală” și „în formă de clopot” sunt sinonime și se bifează amândouă.
+- Toate quiz-urile, inclusiv versiunea de igienă pentru grup, au acum o regulă automată: tipul se stabilește din numărul de răspunsuri corecte. Cu un răspuns e CS, cu mai multe e CM, așa că eroarea nu mai poate apărea.
+
 ### 2026-12-22 · Toate quiz-urile: grupe de mărime aleasă
 - Butonul „Grupe de câte 30” se numește acum „Grupe de întrebări” în toate cele 6 quiz-uri: anatomie, biostatistică, fiziologie, igienă, nursing și psihologie.
 - Când intri în el, sus e o listă din care alegi câte întrebări să fie într-o grupă: 10, 15, 20, 25, 30, 40, 50, 75 sau 100. Grupele se refac imediat.
