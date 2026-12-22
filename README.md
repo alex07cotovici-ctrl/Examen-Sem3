@@ -13,6 +13,10 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-22 · Toate quiz-urile: același buton de întoarcere, fără zile la rând
+- Butonul din stânga sus e acum identic în toate cele 6 quiz-uri: „‹ Toate quiz-urile”, rotunjit. La Biostatistică și Psihologie era „Pagina principală”, cu alt stil.
+- Am scos „X zile la rând” și de pe prima pagină a fiecărui quiz (și din versiunea de igienă pentru grup). A rămas doar în Statistici.
+
 ### 2026-12-22 · Pagina principală: fără „activ …” și fără zile la rând, plus eticheta „Finalizat”
 - Am scos eticheta „activ azi / ieri / acum X zile” de pe fiecare card.
 - Am scos chip-ul „X zile la rând” de sus. A rămas doar „răspunsuri azi”.

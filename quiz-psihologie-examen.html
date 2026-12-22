@@ -265,11 +265,12 @@ body.focus #fin{flex:none;margin-bottom:8px}
  .card{padding:15px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.mma{stroke-dashoffset:0}}
+.hublink{display:inline-flex;align-items:center;gap:4px;margin-bottom:14px;font:600 .85rem/1 var(--f-body);color:var(--mute);text-decoration:none;padding:7px 12px 7px 8px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}.hublink:hover{color:var(--accent);border-color:var(--accent)}.hublink svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2}
 </style></head><body>
 
 <!-- HOME -->
 <main class="wrap" id="home">
- <a class="btn sm" href="index.html" style="margin:0 0 14px;width:max-content;text-decoration:none;color:inherit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Pagina principală</a>
+ <a class="hublink" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Toate quiz-urile</a>
  <header class="top">
   <div>
    <span class="eyebrow">Psihologie medicală · 2026–2027</span>
@@ -406,10 +407,10 @@ function wireBack(fn){document.querySelectorAll("#view [data-back]").forEach(b=>
 function streakDays(){let s=0;for(let k=0;k<400;k++){const v=LOG[dk(k)];if(v&&v[0]+v[1]>0)s++;else if(k>0)break}return s}
 function home(){
  const mw=mostWrong().length,sn=IDX.filter(seenQ),r=sn.filter(goodQ).length,du=due().length,wr=wrongNow().length,bm=IDX.filter(isBM).length;
- const t=LOG[dk(0)]||[0,0],td=t[0]+t[1],g=META.set.goal,p=Math.min(1,td/g),sd=streakDays();
+ const t=LOG[dk(0)]||[0,0],td=t[0]+t[1],g=META.set.goal,p=Math.min(1,td/g);
  $("ringfg").style.strokeDashoffset=169.6*(1-p);$("ringtx").textContent=td;
  $("goaltx").textContent=td>=g?`Obiectiv atins azi: ${td} răspunsuri`:`Obiectiv azi: ${td} din ${g} răspunsuri`;
- $("hchips").innerHTML=`<span class="chip"><b>${sn.length}</b>/ ${D.length} parcurse</span>`+(sn.length?`<span class="chip"><b>${Math.round(r/sn.length*100)}%</b> corecte</span>`:"")+`<span class="chip"><b>${sd}</b> ${sd===1?"zi":"zile"} la rând</span>`;
+ $("hchips").innerHTML=`<span class="chip"><b>${sn.length}</b>/ ${D.length} parcurse</span>`+(sn.length?`<span class="chip"><b>${Math.round(r/sn.length*100)}%</b> corecte</span>`:"");
  const ls=META.last;
  if(ls&&ls.ns&&ls.ns.length){$("resume").hidden=false;const k=ls.ns.indexOf(ls.qn);$("resumetx").textContent=`${ls.title} · întrebarea ${k+1} din ${ls.ns.length}`}else $("resume").hidden=true;
  const M=[
