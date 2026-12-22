@@ -5,13 +5,20 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 | Fișier | Materie | Întrebări |
 |---|---|---|
 | quiz-anatomie-completa.html | Anatomie | 1424 |
-| quiz-nursing.html | Nursing | 347 |
+| quiz-nursing.html | Nursing | 341 |
 | quiz-psihologie-examen.html | Psihologie medicală | 300 |
-| quiz-igiena.html | Igienă | 160 |
+| quiz-igiena.html | Igienă | 285 |
 | quiz-fiziologie-examen.html | Fiziologie | 361 |
 | quiz-biostatistica.html | Biostatistică | 465 |
 
+Regulile după care se face un quiz nou sunt în [GHID-QUIZ.md](GHID-QUIZ.md).
+
 ## Istoric modificări
+
+### 2026-12-22 · Ghid pentru Claude: cum se face un quiz
+- Am adăugat `GHID-QUIZ.md`: formatul datelor, ordinea surselor pentru răspunsuri, funcțiile obligatorii, regulile de aspect, publicarea și versiunea de trimis altora.
+- Conține două scripturi: `construieste.py` (face un quiz nou pornind de la fiziologie) și `verifica.py` (caută greșeli în date). Le-am testat cu un quiz de probă de 40 de întrebări, care nu e în repo.
+- Am corectat numărul de întrebări din tabelul de mai sus: Nursing 341, Igienă 285.
 
 ### 2026-12-22 · Toate quiz-urile: același buton de întoarcere, fără zile la rând
 - Butonul din stânga sus e acum identic în toate cele 6 quiz-uri: „‹ Toate quiz-urile”, rotunjit. La Biostatistică și Psihologie era „Pagina principală”, cu alt stil.
