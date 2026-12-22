@@ -418,7 +418,7 @@ function home(){
  if(ls&&ls.ns&&ls.ns.length){$("resume").hidden=false;const k=ls.ns.indexOf(ls.qn);$("resumetx").textContent=`${ls.title} · întrebarea ${k+1} din ${ls.ns.length}`}else $("resume").hidden=true;
  const M=[
   ["cat","","Pe categorii",`${CATS.length} teme, de la variabile la designul studiilor`,showCats],
-  ["grp","","Grupe de câte 30","1–30, 31–60 și așa mai departe",showGroups],
+  ["grp","","Grupe de întrebări",`Acum câte ${gsz()}: 1–${gsz()}, ${gsz()+1}–${2*gsz()}… Mărimea o alegi înăuntru`,showGroups],
   ["test","vein","Mod test","Alegi câte întrebări, categoriile și cronometrul",showTestCfg],
   ["rev","",`Revizuire inteligentă${mw?`<span class="badge">${Math.min(mw,30)}</span>`:""}`,mw?"Întrebările pe care le-ai greșit de cele mai multe ori":"Aici apar întrebările greșite de cele mai multe ori",startReview],
   ["wrong","art",`Greșelile mele${wr?`<span class="badge">${wr}</span>`:""}`,wr?"Reia întrebările greșite ultima dată":"Nicio greșeală deocamdată",startWrong],
@@ -437,12 +437,13 @@ function showCats(){
  const v=$("view");v.innerHTML=hdr("Pe categorii")+`<div class="list">`+CATS.map((c,k)=>{const idx=IDX.filter(i=>D[i].cat===c),f=pinfo(idx);
   return `<button class="row" data-k="${k}"><span class="num">${String(k+1).padStart(2,"0")}</span><span style="min-width:0"><b>${esc(c)}</b><small>${idx.length} întrebări · ${f.sn} parcurse</small>${miniBar(f)}</span><span class="pct">${f.p===null?"–":f.p+"%"}</span></button>`}).join("")+`</div>`;
  wireBack();v.querySelectorAll(".row").forEach(b=>b.onclick=()=>{const c=CATS[+b.dataset.k];openScope(c,IDX.filter(i=>D[i].cat===c),"lab","cats")});scr("view")}
-function groups(){const G=[];for(let a=0;a<D.length;a+=30)G.push(IDX.slice(a,a+30));return G}
+const GSZ=[10,15,20,25,30,40,50,75,100];function gsz(){const z=+(META.set.gsz||30);return GSZ.includes(z)?z:30}
+function groups(){const z=gsz(),G=[];for(let a=0;a<IDX.length;a+=z)G.push(IDX.slice(a,a+z));return G}
 function showGroups(){
  const G=groups(),v=$("view");
- v.innerHTML=hdr("Grupe de câte 30")+`<div class="ggrid">`+G.map((idx,k)=>{const f=pinfo(idx),cs=[...new Set(idx.map(i=>D[i].cat))];
+ v.innerHTML=hdr("Grupe de întrebări")+`<div class="gsz" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px"><label for="gsz" style="font-weight:600">Câte întrebări într-o grupă</label><select id="gsz" aria-label="Mărimea grupei">${GSZ.map(z=>`<option value="${z}"${z===gsz()?" selected":""}>câte ${z}</option>`).join("")}</select><small class="mute">${G.length} grupe</small></div><div class="ggrid">`+G.map((idx,k)=>{const f=pinfo(idx),cs=[...new Set(idx.map(i=>D[i].cat))];
   return `<button class="row" data-k="${k}"><span><b class="mono">${D[idx[0]].n}–${D[idx[idx.length-1]].n}</b><small>${f.sn}/${f.n} · ${f.p===null?"neînceput":f.p+"% corecte"}</small>${miniBar(f)}<small style="display:block;margin-top:6px;font-size:.74rem">${esc(cs.join(", "))}</small></span></button>`}).join("")+`</div>`;
- wireBack();v.querySelectorAll(".row").forEach(b=>b.onclick=()=>{const idx=G[+b.dataset.k];openScope(`Grupa ${D[idx[0]].n}–${D[idx[idx.length-1]].n}`,idx,"n","groups")});scr("view")}
+ wireBack();$("gsz").onchange=e=>{META.set.gsz=+e.target.value;saveM();showGroups()};v.querySelectorAll(".row").forEach(b=>b.onclick=()=>{const idx=G[+b.dataset.k];openScope(`Grupa ${D[idx[0]].n}–${D[idx[idx.length-1]].n}`,idx,"n","groups")});scr("view")}
 
 function reviewPick(n){const now=Date.now();
  let p=due().sort((a,b)=>(HH(a).box||0)-(HH(b).box||0)||(HH(b).w||0)-(HH(a).w||0)).slice(0,n);

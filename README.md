@@ -13,6 +13,13 @@ Site cu quiz-urile pentru examenele din semestrul 3. `index.html` e pagina princ
 
 ## Istoric modificări
 
+### 2026-12-22 · Toate quiz-urile: grupe de mărime aleasă
+- Butonul „Grupe de câte 30” se numește acum „Grupe de întrebări” în toate cele 6 quiz-uri: anatomie, biostatistică, fiziologie, igienă, nursing și psihologie.
+- Când intri în el, sus e o listă din care alegi câte întrebări să fie într-o grupă: 10, 15, 20, 25, 30, 40, 50, 75 sau 100. Grupele se refac imediat.
+- Mărimea aleasă se ține minte, separat pentru fiecare quiz. Pe pagina principală, sub buton, scrie mărimea curentă.
+- La nursing, etichetele grupelor folosesc numerele din culegere. Pentru că unele întrebări au fost scoase, o grupă poate apărea ca 1–21, deși are tot 20 de întrebări.
+- Aceeași schimbare e făcută și în versiunea de igienă pentru grup.
+
 ### 2026-12-22 · Nursing: actualizat după culegerea corectată finală (Teste_nursing_2026_corectat.pdf)
 - Șase întrebări sunt marcate în culegere „ÎNTREBARE SCOASĂ DIN SISTEM”: 18, 130, 141, 239, 251 și 310. Le-am scos din quiz, care are acum 341 de întrebări; numerotarea rămâne cea din culegere.
 - Răspunsuri schimbate după bold-ul din culegerea corectată:
